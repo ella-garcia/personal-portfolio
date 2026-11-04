@@ -3,7 +3,7 @@ import { ThemeProvider } from "next-themes";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Ella Garcia — Strategist",
+  title: "Ella Garcia",
   description:
     "Ex-Google. Technical product and deployment lead. Building AI and data products from discovery to live deployment. Currently completing a dual MS CS and MBA at IE University in Madrid.",
 };
