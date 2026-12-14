@@ -110,7 +110,7 @@ export default function ProjectsPage() {
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "var(--space-4)", margin: "var(--space-4) 0" }}>
                 <div style={{ display: "grid", gap: "var(--space-1)" }}>
                   <span style={{ fontSize: 13, color: "var(--ink-muted)" }}>What it got right</span>
-                  <span className="body">87% of predicted content came up. 21 of 25 bingo squares.</span>
+                  <span className="body">XX% of predicted content came up. XX of XX bingo squares.</span>
                 </div>
                 <div style={{ display: "grid", gap: "var(--space-1)" }}>
                   <span style={{ fontSize: 13, color: "var(--ink-muted)" }}>What it got wrong</span>
@@ -139,24 +139,6 @@ export default function ProjectsPage() {
               </p>
             </div>
 
-            {/* HappyRobot */}
-            <a
-              className="eg-card"
-              href="/happyrobot"
-              style={{ gridColumn: "span 12" }}
-            >
-              <span className="eg-notch"><span className="eg-arrow" aria-hidden="true"><ArrowIcon /></span></span>
-              <div className="eg-card-head">
-                <span className="eg-card-title">How I&apos;d work as a Deployment Strategist at HappyRobot</span>
-                <span className="eg-tag eg-tag--shipped">Application portfolio</span>
-              </div>
-              <ul className="eg-tags" style={{ marginTop: "var(--space-2)" }}>
-                {["Deployment strategy", "Account planning", "Enterprise sales", "Telecom"].map((t) => <li className="eg-tag" key={t}>{t}</li>)}
-              </ul>
-              <p className="eg-card-body">
-                Eight sections laying out how I&apos;d approach the role: why HappyRobot and why now, two past partnerships and what I changed after each, how I&apos;d work alongside an FDE, a full account prep for a first telecom customer from Madrid, a measurement framework, and a 30-day plan.
-              </p>
-            </a>
 
           </div>
         </section>

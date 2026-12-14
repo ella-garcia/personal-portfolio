@@ -29,14 +29,14 @@ const entries: Entry[] = [
     years: "2022–2025",
     company: "Google · Product Deployment Engineer · Singapore",
     lines: [
-      "Owned the product and technical strategy for Southeast Asia's and Pakistan's largest advertisers — a $160M portfolio. Built AI-enabled advertising solutions on Gemini and GCP, led go-to-market for GA4 and YouTube, and served as IC lead for the Video product area across SEA. Contributed as an analyst to Google's 2024 South East Asia e-Conomy Report on the creator economy.",
+      "Owned the product and technical strategy for Southeast Asia's and Pakistan's largest advertisers — a $XXM portfolio. Built AI-enabled advertising solutions on Gemini and GCP, led go-to-market for GA4 and YouTube, and served as IC lead for the Video product area across SEA. Contributed as an analyst to Google's 2024 South East Asia e-Conomy Report on the creator economy.",
     ],
   },
   {
     years: "2020–2022",
     company: "Knovo · Product Development Engineer → Business Analyst · Singapore",
     lines: [
-      "Led product and design across two roles at this EdTech startup. Migrated the platform from web to cross-platform (Figma), shipped profile and wallet features (+20% engagement), and ran A/B testing and usability research. As Business Analyst: developed the go-to-market strategy for expansion into the Philippines.",
+      "Led product and design across two roles at this EdTech startup. Migrated the platform from web to cross-platform (Figma), shipped profile and wallet features (+XX% engagement), and ran A/B testing and usability research. As Business Analyst: developed the go-to-market strategy for expansion into the Philippines.",
     ],
   },
   {
@@ -57,7 +57,7 @@ const entries: Entry[] = [
     years: "2015–2019",
     company: "Early career · Austin / Manila / Shanghai",
     lines: [
-      "Product Designer at Modo (React/JS) · Teaching Assistant at UT Austin (Mobile Apps, Web Services, Enterprise Computing) · Data Analyst at Applied Materials (automated IP investigation intake: 2 weeks → 4 hours) · Technology Intern at Liwayway Marketing in Shanghai · IT Intern at Manila Department of Public Works (built a Messenger chatbot that cut information turnaround from 2 weeks to 3 days) · Trading Analyst at the Philippine Stock Exchange.",
+      "Product Designer at Modo (React/JS) · Teaching Assistant at UT Austin (Mobile Apps, Web Services, Enterprise Computing) · Data Analyst at Applied Materials (automated IP investigation intake: XX weeks → XX hours) · Technology Intern at Liwayway Marketing in Shanghai · IT Intern at Manila Department of Public Works (built a Messenger chatbot that cut information turnaround from 2 weeks to 3 days) · Trading Analyst at the Philippine Stock Exchange.",
     ],
   },
 ];

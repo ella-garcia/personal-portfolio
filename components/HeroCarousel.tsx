@@ -9,7 +9,7 @@ const slides = [
     mutedColor: "rgba(255,255,255,0.55)",
     label: "Kerubin Capital",
     title: "Gender-Smart\nInvesting Map",
-    outcome: "Mapped 2,400+ institutions across the Philippines",
+    outcome: "Mapped XX+ institutions across the Philippines",
     tag: "Data · Geospatial",
   },
   {
@@ -36,7 +36,7 @@ const slides = [
     mutedColor: "rgba(38,41,41,0.55)",
     label: "Republic of the Philippines · Commissioned",
     title: "SONA\nPrediction",
-    outcome: "Predicted 11 of 14 legislative themes before delivery",
+    outcome: "Predicted XX of XX legislative themes before delivery",
     tag: "NLP · Political data",
   },
 ];
